@@ -1,0 +1,67 @@
+[12:28:34.537] [INFO] storybook v10.2.13
+[12:28:34.795] [DEBUG] Getting package.json info for /home/nick/medic/package.json...
+[12:28:34.811] [ERROR] [38;2;241;97;97mSB_CORE-SERVER_0002 (CriticalPresetLoadError): Storybook failed to load the following preset: ./.storybook/main.ts.
+
+Please check whether your setup is correct, the Storybook dependencies (and their peer dependencies) are installed correctly and there are no package version clashes.
+
+If you believe this is a bug, please open an issue on Github.
+
+SB_CORE-SERVER_0002 (CriticalPresetLoadError): Storybook failed to load the following preset: @storybook/addon-webpack5-compiler-swc.
+
+Please check whether your setup is correct, the Storybook dependencies (and their peer dependencies) are installed correctly and there are no package version clashes.
+
+If you believe this is a bug, please open an issue on Github.
+
+SB_CORE-SERVER_0002 (CriticalPresetLoadError): Storybook failed to load the following preset: ./node_modules/@storybook/addon-webpack5-compiler-swc/dist/preset.cjs.
+
+Please check whether your setup is correct, the Storybook dependencies (and their peer dependencies) are installed correctly and there are no package version clashes.
+
+If you believe this is a bug, please open an issue on Github.
+
+Error [ERR_REQUIRE_ESM]: require() of ES Module ./node_modules/storybook/dist/common/index.js from ./node_modules/@storybook/addon-webpack5-compiler-swc/dist/preset.cjs not supported.
+Instead change the require of index.js in ./node_modules/@storybook/addon-webpack5-compiler-swc/dist/preset.cjs to a dynamic import() which is available in all CommonJS modules.
+    at Object.<anonymous> (./node_modules/@storybook/addon-webpack5-compiler-swc/dist/preset.cjs:1:59)
+
+More info: 
+
+    at loadPreset (file://./node_modules/storybook/dist/_node-chunks/chunk-CUCNHZNT.js:10081:13)
+    at async Promise.all (index 0)
+    at async loadPresets (file://./node_modules/storybook/dist/_node-chunks/chunk-CUCNHZNT.js:10090:73)
+    at async loadPreset (file://./node_modules/storybook/dist/_node-chunks/chunk-CUCNHZNT.js:10063:12)
+    at async Promise.all (index 0)
+    at async loadPresets (file://./node_modules/storybook/dist/_node-chunks/chunk-CUCNHZNT.js:10090:73)
+    at async loadPreset (file://./node_modules/storybook/dist/_node-chunks/chunk-CUCNHZNT.js:10064:12)
+    at async Promise.all (index 1)
+    at async loadPresets (file://./node_modules/storybook/dist/_node-chunks/chunk-CUCNHZNT.js:10090:73)
+    at async getPresets (file://./node_modules/storybook/dist/_node-chunks/chunk-CUCNHZNT.js:10121:23)
+
+More info: 
+
+    at loadPreset (file://./node_modules/storybook/dist/_node-chunks/chunk-CUCNHZNT.js:10081:13)
+    at async Promise.all (index 0)
+    at async loadPresets (file://./node_modules/storybook/dist/_node-chunks/chunk-CUCNHZNT.js:10090:73)
+    at async loadPreset (file://./node_modules/storybook/dist/_node-chunks/chunk-CUCNHZNT.js:10064:12)
+    at async Promise.all (index 1)
+    at async loadPresets (file://./node_modules/storybook/dist/_node-chunks/chunk-CUCNHZNT.js:10090:73)
+    at async getPresets (file://./node_modules/storybook/dist/_node-chunks/chunk-CUCNHZNT.js:10121:23)
+    at async buildDevStandalone (file://./node_modules/storybook/dist/core-server/index.js:7566:17)
+    at async withTelemetry (file://./node_modules/storybook/dist/_node-chunks/chunk-WGZQUMPK.js:218:12)
+    at async dev (file://./node_modules/storybook/dist/bin/core.js:2734:3)
+
+More info: 
+[39m
+    at loadPreset (file://./node_modules/storybook/dist/_node-chunks/chunk-CUCNHZNT.js:10081:13)
+    at async Promise.all (index 1)
+    at async loadPresets (file://./node_modules/storybook/dist/_node-chunks/chunk-CUCNHZNT.js:10090:73)
+    at async getPresets (file://./node_modules/storybook/dist/_node-chunks/chunk-CUCNHZNT.js:10121:23)
+    at async buildDevStandalone (file://./node_modules/storybook/dist/core-server/index.js:7566:17)
+    at async withTelemetry (file://./node_modules/storybook/dist/_node-chunks/chunk-WGZQUMPK.js:218:12)
+    at async dev (file://./node_modules/storybook/dist/bin/core.js:2734:3)
+    at async _Command.<anonymous> (file://./node_modules/storybook/dist/bin/core.js:2803:92)
+[12:28:34.826] [WARN] Broken build, fix the error above.
+You may need to refresh the browser.
+[12:28:34.834] [WARN]   Failed to load preset: {"name":"/home/nick/medic/node_modules/@storybook/addon-webpack5-compiler-swc/dist/preset.cjs"} on level 2
+[12:28:34.835] [ERROR] [38;2;241;97;97mError [ERR_REQUIRE_ESM]: require() of ES Module ./node_modules/storybook/dist/common/index.js from ./node_modules/@storybook/addon-webpack5-compiler-swc/dist/preset.cjs not supported.
+Instead change the require of index.js in ./node_modules/@storybook/addon-webpack5-compiler-swc/dist/preset.cjs to a dynamic import() which is available in all CommonJS modules.[39m
+    at Object.<anonymous> (./node_modules/@storybook/addon-webpack5-compiler-swc/dist/preset.cjs:1:59)
+[12:28:45.184] [PROMPT] Would you like to send anonymous crash reports to improve Storybook and fix bugs faster? {"choice":true}

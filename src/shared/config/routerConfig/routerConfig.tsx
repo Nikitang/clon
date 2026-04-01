@@ -1,0 +1,40 @@
+import { RouteProps } from 'react-router-dom';
+
+import { AboutPage } from 'pages/AboutPage';
+import { MainPage } from 'pages/MainPage';
+import { NotFoundPage } from 'pages/NotFoundPage';
+
+type AppRouterProps = RouteProps & {
+    authOnly?: boolean;
+};
+
+export enum AppRoutes {
+    MAIN = 'main',
+    ABOUT = 'about',
+    //last
+    NOT_FOUND = 'not_found',
+}
+
+export const RoutePath: Record<AppRoutes, string> = {
+    [AppRoutes.MAIN]: '/',
+    [AppRoutes.ABOUT]: '/about',
+    [AppRoutes.NOT_FOUND]: '*',
+};
+
+export const routerConfig: Record<AppRoutes, AppRouterProps> = {
+    [AppRoutes.MAIN]: {
+        path: RoutePath.main,
+        element: <MainPage />,
+    },
+
+    [AppRoutes.ABOUT]: {
+        path: RoutePath.about,
+        element: <AboutPage />,
+    },
+
+    //last
+    [AppRoutes.NOT_FOUND]: {
+        path: RoutePath.not_found,
+        element: <NotFoundPage />,
+    },
+};
